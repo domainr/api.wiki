@@ -6,7 +6,7 @@ There are two APIs: an HTML forms API for simple integrations, and a JSON-based 
 
 ## News and updates
 
-Join the [domainr-api announcement list](https://groups.io/org/groupsio/domainr-api) for infrequent updates. Subscribe by email: `domainr-api+subscribe@groups.io`
+Join the [domainr-api announcement list](https://groups.io/org/groupsio/domainr-api) for infrequent updates. Subscribe by email: [domainr-api+subscribe@groups.io](mailto:domainr-api+subscribe@groups.io)
 
 ## Terms of use
 
