@@ -170,11 +170,6 @@ Domainr supports simple integration via HTML forms. The following code snippets 
 
 ### Domain Search
 
-<form method="GET" action="https://domainr.com/" target="new">
-  <input type="text" name="q" />
-  <input type="submit" value="Search">
-</form>
-
 ```html
 <form method="GET" action="https://domainr.com/" target="new">
   <input type="text" name="q" />
@@ -184,11 +179,6 @@ Domainr supports simple integration via HTML forms. The following code snippets 
 
 ### Register a domain
 
-<form method="GET" action="https://domainr.com/api/register" target="new">
-  <input type="text" name="domain" />
-  <input type="submit" value="Register" />
-</form>
-
 ```html
 <form method="GET" action="https://domainr.com/api/register" target="new">
   <input type="text" name="domain" />
@@ -196,18 +186,7 @@ Domainr supports simple integration via HTML forms. The following code snippets 
 </form>
 ```
 
-
 ### Specify a registrar
-
-<form method="GET" action="https://domainr.com/api/register" target="new">
-  <input type="text" name="domain" />
-  <select name="registrar">
-    <option value="dreamhost.com">Dreamhost</option>
-    <option value="101domain.com">101 Domain</option>
-    <option value="godaddy.com">Go Daddy</option>
-  </select>
-  <input type="submit" value="Register" />
-</form>
 
 ```html
 <form method="GET" action="https://domainr.com/api/register" target="new">
@@ -261,7 +240,7 @@ Domainr supports simple integration via HTML forms. The following code snippets 
 
 ### Language clients
 
-#### C#
+#### `C#`
 
 - [Client](https://github.com/ScottIsAFool/DomainrSharp) & [nuget](https://nuget.org/packages/DomainrSharp/) by [Scott Lovegrove](http://www.scottisafool.co.uk/)
 
