@@ -1,5 +1,7 @@
 # Forms API
 
+> **Notice:** Usage of this API is subject to Domainr's [Terms of Use](https://github.com/domainr/api/wiki/Terms)
+
 Domainr supports simple integration via HTML forms. The following code snippets demonstrate search and register integration.
 
 ### Domain Search
