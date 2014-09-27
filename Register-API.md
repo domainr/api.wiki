@@ -1,6 +1,6 @@
 ## Register API
 
-> **Notice:** Usage of this API is subject to Domainr's [Terms of Use](https://github.com/domainr/api/wiki/Terms)
+> **Notice:** Usage of this API subject to the Domainr API [Terms of Use](https://github.com/domainr/api/wiki/Terms).
 
 The register API takes a domain parameter and responds with an HTTP redirect to a supporting registrar:
 
