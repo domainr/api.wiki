@@ -12,6 +12,6 @@ The Domainr API lets you programmatically interact with [Domainr](https://domain
 
 There are two APIs: an HTML forms API for simple integrations, and a JSON-based API for web services and client-side implementations written in JavaScript.
 
-## News and updates
+## News and Updates
 
 Join the [domainr-api announcement list](https://groups.io/org/groupsio/domainr-api) for infrequent updates. Subscribe by email: [domainr-api+subscribe@groups.io](mailto:domainr-api+subscribe@groups.io)
