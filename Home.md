@@ -1,10 +1,12 @@
 # Domainr API
 
-> **Note**
+> #### Notice
 
-> As of December 1, 2014, the Domainr API will require a `client_id` for all requests. If you have, or are building a product or service that uses the Domainr API, fill out the form below. We’ll provide you with an API client ID to ensure access after December 1.
+> Effective **December 1, 2014**, the Domainr API will require a `client_id` for all requests. If you have, or are building a product or service that uses the Domainr API, fill out the form below. We’ll provide you with an API client ID to ensure access after December 1.
 
-> [Register a Domainr API client or get a new client ID](https://docs.google.com/forms/d/191jRookiODgYynxmX8rXuWTb4yE2gkw3N06wHF44tYs/viewform)
+> [**Register a Domainr API client or get a new client ID**](https://docs.google.com/forms/d/191jRookiODgYynxmX8rXuWTb4yE2gkw3N06wHF44tYs/viewform)
+
+## Overview
 
 The Domainr API lets you programmatically interact with [Domainr](https://domainr.com/).
 
