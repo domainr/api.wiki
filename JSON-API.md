@@ -1,6 +1,6 @@
 ## JSON API
 
-> **Notice:** Usage of this API is subject to Domainr's [Terms of Use](https://github.com/domainr/api/wiki/Terms)
+> **Notice:** Usage of this API subject to the Domainr API [Terms of Use](https://github.com/domainr/api/wiki/Terms).
 
 ### Introduction
 
