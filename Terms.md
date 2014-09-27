@@ -1,4 +1,4 @@
-## Terms of use
+# Terms of Use
 
 Domainr provides an open platform for finding available domain names, and the Domainr API lets you integrate domain search into your projects. Principles we'd like you to follow when using the Domainr API:
 
