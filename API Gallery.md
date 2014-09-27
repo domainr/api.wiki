@@ -36,7 +36,7 @@
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
 
-## Language clients
+## Libraries
 
 ### C#
 
