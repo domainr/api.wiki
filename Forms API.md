@@ -1,4 +1,4 @@
-## HTML forms API
+# Forms API
 
 Domainr supports simple integration via HTML forms. The following code snippets demonstrate search and register integration.
 
