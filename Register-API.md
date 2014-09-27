@@ -1,1 +1,9 @@
-text
+## Register API
+
+The register API takes a domain parameter and responds with an HTTP redirect to a supporting registrar:
+
+> [https://domainr.com/api/register?domain=try.me](https://domainr.com/api/register?domain=try.me)
+
+The API also accepts an optional registrar parameter:
+
+> [https://domainr.com/api/register?domain=try.me&registrar=namecheap.com](https://domainr.com/api/register?domain=try.me&registrar=namecheap.com)
