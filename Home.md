@@ -1,4 +1,4 @@
-# Domainr developer API
+# Domainr API
 
 > **Note**
 
