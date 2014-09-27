@@ -1,6 +1,6 @@
-## API Gallery
+# API Gallery
 
-### Official Domainr apps
+## Official Domainr apps
 
 - [Domainr for web](https://domainr.com/) by [nb.io, LLC](http://nb.io/)
 - [Domainr for iPhone](http://itunes.apple.com/us/app/domainr/id366250105?at=10l4Wj) by [Sahil Desai](https://twitter.com/sahil) — [iOS v1-6, source on Github](https://github.com/nbio/domainr-iphone)
@@ -8,25 +8,25 @@
 - [Domainr for Chrome](https://chrome.google.com/webstore/detail/domainr/ckimnhkhhfcedianojdljjgpgachccpf) by [Connor Montgomery](http://cnnr.me/) — [source on Github](https://github.com/nbio/domainr-chrome)
 - [Domainr for Windows Phone](http://windowsphone.com/s?appid=67806bb0-2461-40af-af03-ba6ac7b99b92) by [Scott Lovegrove](http://www.scottisafool.co.uk/) — [source on Github](https://github.com/nbio/domainr-windows-phone)
 
-### Third-party apps
+## Third-party apps
 
-#### Web
+### Web
 
 - [Dandydomains](http://zaccolley.com/dandydomains/) by [Zac Colley](http://zaccolley.com/)
 - [We Domain Search](http://wedomainsearch.com/) by [Andrey Petrov](http://shazow.net/)
 - [Project Name Chooser](http://project-naming.herokuapp.com/) by [Hartley Brody](http://blog.hartleybrody.com/)
 
-#### Android
+### Android
 
 - [Domainrer](https://play.google.com/store/apps/details?id=com.singlebyte.domainrer) by [SingleByte](http://singlebyte.net/)
 - [Exygy Domains](https://play.google.com/store/apps/details?id=com.exygy.domains) by [Exygy](http://exygy.com/)
 
-#### IRC
+### IRC
 
 - [CloudBot plugin](https://github.com/ClouDev/CloudBot/blob/develop/plugins/domainr.py) by [Daniel Barnes](https://github.com/nasonfish)
 - [UltrosBot plugin](https://github.com/UltrosBot/Ultros-contrib/tree/master/Domai.nr) by [Sean Gordon](https://github.com/rakiru)
 
-#### Other
+### Other
 
 - [dNominator for iOS](http://dnominator.com/) by [Alpis Design](http://alpisdesign.com/)
 - [Dominio for webOS](https://github.com/rmxdave/dominio) by [David Strack](http://dave.li/)
@@ -36,38 +36,38 @@
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
 
-### Language clients
+## Language clients
 
-#### `C#`
+### C#
 
 - [Client](https://github.com/ScottIsAFool/DomainrSharp) & [nuget](https://nuget.org/packages/DomainrSharp/) by [Scott Lovegrove](http://www.scottisafool.co.uk/)
 
-#### Factor
+### Factor
 
 - [Client](https://github.com/mrjbq7/re-factor/blob/master/domainr/domainr.factor) by [John Benediktsson](http://re-factor.blogspot.com/2013/08/domainr.html)
 
-#### Node.js
+### JavaScript / Node.js
 
 - [Client](https://github.com/connor/Domainr-Node) by [Connor Montgomery](http://cnnr.me/)
 - [CLI](https://github.com/rmlewisuk/is-available) by [Robb Lewis](http://robblewis.me/)
 
-#### Objective-C
+### Objective-C
 
 - [Client](https://github.com/connor/domainr-objectiveC) by [Connor Montgomery](http://cnnr.me/)
 
-#### PHP
+### PHP
 
 - [Client](https://github.com/kflorence/domainr-php) by [Kyle Florence](http://kflorence.com/)
 - [cURL class](https://github.com/php-curl-class/php-curl-class/blob/master/examples/domainr_search_domain_name_availability.php) by [Zach Borboa](https://github.com/zachborboa)
 
-#### Python
+### Python
 
 - [CLI](https://github.com/talsafran/domainr) by [Tal Safran](http://www.talsafran.com/)
 - [CLI](https://github.com/zachwill/dom/) by [Zack Williams](http://zachwill.com/)
 - [Client](https://github.com/connor/domainr-python) & [CLI](https://github.com/connor/domainr) by [Connor Montgomery](http://cnnr.me/)
 - [Client](https://github.com/davemenninger/domainr.py) by [Dave Menninger](http://davemenninger.blogspot.com/)
 
-#### Ruby
+### Ruby
 
 - [Client](https://github.com/stve/domainr) by [Steve Agalloco](https://github.com/stve)
 - [Gem](https://github.com/Pablo-Merino/domainr-gem) by [Pablo Merino](https://github.com/Pablo-Merino)
