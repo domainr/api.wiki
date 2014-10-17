@@ -50,6 +50,7 @@
 
 - [Client](https://github.com/connor/Domainr-Node) by [Connor Montgomery](http://cnnr.me/)
 - [CLI](https://github.com/rmlewisuk/is-available) by [Robb Lewis](http://robblewis.me/)
+- [CLI](https://github.com/fundon/domainr) by FangDun Cai
 
 ### Objective-C
 
