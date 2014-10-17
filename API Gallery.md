@@ -3,18 +3,18 @@
 ## Official Domainr Apps
 
 - [Domainr for web](https://domainr.com/) by [nb.io, LLC](http://nb.io/)
-- [Domainr for iPhone](http://itunes.apple.com/us/app/domainr/id366250105?at=10l4Wj) by [Sahil Desai](https://twitter.com/sahil) — [iOS v1-6, source on Github](https://github.com/nbio/domainr-iphone)
-- [Domainr for Android](https://play.google.com/store/apps/details?id=com.domainr) by [Connor Hindley](https://github.com/connyay) — [source on Github](https://github.com/nbio/domainr-android)
-- [Domainr for Chrome](https://chrome.google.com/webstore/detail/domainr/ckimnhkhhfcedianojdljjgpgachccpf) by [Connor Montgomery](http://cnnr.me/) — [source on Github](https://github.com/nbio/domainr-chrome)
-- [Domainr for Windows Phone](http://windowsphone.com/s?appid=67806bb0-2461-40af-af03-ba6ac7b99b92) by [Scott Lovegrove](http://www.scottisafool.co.uk/) — [source on Github](https://github.com/nbio/domainr-windows-phone)
+- [Domainr for iPhone](http://itunes.apple.com/us/app/domainr/id366250105?at=10l4Wj) by [Sahil Desai](https://twitter.com/sahil) — iOS v1-6, source on [Github](https://github.com/nbio/domainr-iphone)
+- [Domainr for Android](https://play.google.com/store/apps/details?id=com.domainr) by [Connor Hindley](https://github.com/connyay) — source on [Github](https://github.com/nbio/domainr-android)
+- [Domainr for Chrome](https://chrome.google.com/webstore/detail/domainr/ckimnhkhhfcedianojdljjgpgachccpf) by [Connor Montgomery](http://cnnr.me/) — source on [Github](https://github.com/nbio/domainr-chrome)
+- [Domainr for Windows Phone](http://windowsphone.com/s?appid=67806bb0-2461-40af-af03-ba6ac7b99b92) by [Scott Lovegrove](http://www.scottisafool.co.uk/) — source on [Github](https://github.com/nbio/domainr-windows-phone)
 
 ## Third-party Apps
 
 ### Web
 
 - [Dandydomains](http://zaccolley.com/dandydomains/) by [Zac Colley](http://zaccolley.com/)
-- [We Domain Search](http://wedomainsearch.com/) by [Andrey Petrov](http://shazow.net/)
-- [Project Name Chooser](http://project-naming.herokuapp.com/) by [Hartley Brody](http://blog.hartleybrody.com/)
+- [We Domain Search](http://wedomainsearch.com/) by [Andrey Petrov](http://shazow.net/) — source on [Github](https://github.com/shazow/wedomainsearch/)
+- [Project Name Chooser](http://project-naming.herokuapp.com/) by [Hartley Brody](http://blog.hartleybrody.com/) — source on [Github](https://github.com/hartleybrody/naming)
 
 ### Android
 
