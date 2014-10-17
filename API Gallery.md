@@ -12,7 +12,7 @@
 
 ### Web
 
-- [Dandydomains](http://zaccolley.com/dandydomains/) by [Zac Colley](http://zaccolley.com/)
+- [Dandydomains](http://zaccolley.com/dandydomains/) by [Zac Colley](http://zaccolley.com/) — source on [Github](https://github.com/zaccolley/dandydomains/)
 - [We Domain Search](http://wedomainsearch.com/) by [Andrey Petrov](http://shazow.net/) — source on [Github](https://github.com/shazow/wedomainsearch/)
 - [Project Name Chooser](http://project-naming.herokuapp.com/) by [Hartley Brody](http://blog.hartleybrody.com/) — source on [Github](https://github.com/hartleybrody/naming)
 
