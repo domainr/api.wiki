@@ -16,6 +16,11 @@
 - [We Domain Search](http://wedomainsearch.com/) by [Andrey Petrov](http://shazow.net/) — source on [Github](https://github.com/shazow/wedomainsearch/)
 - [Project Name Chooser](http://project-naming.herokuapp.com/) by [Hartley Brody](http://blog.hartleybrody.com/) — source on [Github](https://github.com/hartleybrody/naming)
 
+### Mac
+
+- [Alfred workflow](https://github.com/dingyi/Alfred-Workflows/tree/master/Domainr) by [Yi Ding](http://dingis.me/)
+- [LaunchBar action](https://github.com/hlissner/lb6-actions/tree/master/actions/Domainr.lbaction) by [Henrik Lissner](http://henrik.io/)
+
 ### Android
 
 - [Domainrer](https://play.google.com/store/apps/details?id=com.singlebyte.domainrer) by [SingleByte](http://singlebyte.net/)
@@ -32,7 +37,6 @@
 - [Dominio for webOS](https://github.com/rmxdave/dominio) by [David Strack](http://dave.li/)
 - [Domain Search for Blackberry](http://appworld.blackberry.com/webstore/content/34042887/) by Olaf Klejnstrup-Jensen
 - [Twitter bot](https://github.com/connor/checkthisdomain-bot) by [Connor Montgomery](http://cnnr.me/)
-- [Alfred workflow](https://github.com/dingyi/Alfred-Workflows/tree/master/Domainr) by [Yi Ding](http://dingis.me/)
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
 
