@@ -39,6 +39,7 @@
 - [Twitter bot](https://github.com/connor/checkthisdomain-bot) by [Connor Montgomery](http://cnnr.me/)
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
+- [Hubot](https://www.npmjs.org/package/hubot-domainr) by [Jussi Kaijalainen](http://jfk.fi)
 
 ## Client Libraries
 
