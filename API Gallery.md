@@ -10,6 +10,10 @@
 
 ## Third-party Apps
 
+### iOS
+
+- [Nominazer](https://itunes.apple.com/es/app/nominazer/id765422087) by [Javi Pérez](http://javiperez.net/)
+- [dNominator](http://dnominator.com/) by [Alpis Design](http://alpisdesign.com/)
 ### Web
 
 - [Dandydomains](http://zaccolley.com/dandydomains/) by [Zac Colley](http://zaccolley.com/) — source on [Github](https://github.com/zaccolley/dandydomains/)
@@ -33,7 +37,6 @@
 
 ### Other
 
-- [dNominator for iOS](http://dnominator.com/) by [Alpis Design](http://alpisdesign.com/)
 - [Dominio for webOS](https://github.com/rmxdave/dominio) by [David Strack](http://dave.li/)
 - [Domain Search for Blackberry](http://appworld.blackberry.com/webstore/content/34042887/) by Olaf Klejnstrup-Jensen
 - [Twitter bot](https://github.com/connor/checkthisdomain-bot) by [Connor Montgomery](http://cnnr.me/)
