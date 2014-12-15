@@ -12,7 +12,7 @@
 
 ### iOS
 
-- [Nominazer](https://itunes.apple.com/es/app/nominazer/id765422087) by [Javi Pérez](http://javiperez.net/)
+- [Nominazer](https://itunes.apple.com/en/app/nominazer/id765422087) by [Javi Pérez](http://javiperez.net/)
 - [dNominator](http://dnominator.com/) by [Alpis Design](http://alpisdesign.com/)
 
 ### Web
