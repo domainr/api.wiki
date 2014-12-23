@@ -1,6 +1,6 @@
 # API Gallery
 
-## Official Domainr Apps
+## Official Domainr apps
 
 - [Domainr for web](https://domainr.com/) by [nb.io, LLC](http://nb.io/)
 - [Domainr for iPhone](http://itunes.apple.com/us/app/domainr/id366250105?at=10l4Wj) by [Sahil Desai](https://twitter.com/sahil) — iOS v1-6, source on [Github](https://github.com/nbio/domainr-iphone)
@@ -8,7 +8,7 @@
 - [Domainr for Chrome](https://chrome.google.com/webstore/detail/domainr/ckimnhkhhfcedianojdljjgpgachccpf) by [Connor Montgomery](http://cnnr.me/) — source on [Github](https://github.com/nbio/domainr-chrome)
 - [Domainr for Windows Phone](http://windowsphone.com/s?appid=67806bb0-2461-40af-af03-ba6ac7b99b92) by [Scott Lovegrove](http://www.scottisafool.co.uk/) — source on [Github](https://github.com/nbio/domainr-windows-phone)
 
-## Third-party Apps
+## Third-party apps
 
 ### iOS
 
@@ -36,6 +36,11 @@
 - [CloudBot plugin](https://github.com/ClouDev/CloudBot/blob/develop/plugins/domainr.py) by [Daniel Barnes](https://github.com/nasonfish)
 - [UltrosBot plugin](https://github.com/UltrosBot/Ultros-contrib/tree/master/Domai.nr) by [Sean Gordon](https://github.com/rakiru)
 
+### Hubot
+
+- [Hubot Domain Me](https://github.com/sprngr/hubot-domain-me) by [Michael Springer](https://github.com/sprngr)
+- [Hubot-domainr](https://www.npmjs.org/package/hubot-domainr) by [Jussi Kaijalainen](http://jfk.fi)
+
 ### Other
 
 - [Dominio for webOS](https://github.com/rmxdave/dominio) by [David Strack](http://dave.li/)
@@ -43,7 +48,6 @@
 - [Twitter bot](https://github.com/connor/checkthisdomain-bot) by [Connor Montgomery](http://cnnr.me/)
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
-- [Hubot](https://www.npmjs.org/package/hubot-domainr) by [Jussi Kaijalainen](http://jfk.fi)
 
 ## Client Libraries
 
