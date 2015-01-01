@@ -59,6 +59,10 @@
 
 - [Client](https://github.com/mrjbq7/re-factor/blob/master/domainr/domainr.factor) by [John Benediktsson](http://re-factor.blogspot.com/2013/08/domainr.html)
 
+### Go
+
+- [Wrapper](https://github.com/mvader/domainr-go) by [Miguel Molina](http://mvader.me/)
+
 ### JavaScript / Node.js
 
 - [Client](https://github.com/connor/Domainr-Node) by [Connor Montgomery](http://cnnr.me/)
