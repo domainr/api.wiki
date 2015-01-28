@@ -50,7 +50,7 @@ The `search` command performs a real-time query of the search term(s) against th
 ##### Request
 
 ```
-curl https://api.domainr.com/v2/search?client_id={client_id}&query=acecafe
+curl "https://api.domainr.com/v2/search?client_id={client_id}&query=acecafe"
 ```
 
 ##### Response
@@ -94,7 +94,7 @@ The `status` command checks the availabilty status of one or more domain names. 
 ##### Request
 
 ```
-https://api.domainr.com/v2/status?client_id={client_id}&domain=ace.coffee,acecafe.com,acecafe.net,acecafe.co,acecafe.io
+curl "https://api.domainr.com/v2/status?client_id={client_id}&domain=ace.coffee,acecafe.com,acecafe.net,acecafe.co,acecafe.io"
 ```
 
 ##### Response
