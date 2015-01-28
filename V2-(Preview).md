@@ -94,7 +94,7 @@ The `status` command checks the availabilty status of one or more domain names. 
 ##### Request
 
 ```
-https://api.domainr.com/v2/status?client_id={yclient_id}&domain=ace.coffee,acecafe.com,acecafe.net,acecafe.co,acecafe.io
+https://api.domainr.com/v2/status?client_id={client_id}&domain=ace.coffee,acecafe.com,acecafe.net,acecafe.co,acecafe.io
 ```
 
 ##### Response
