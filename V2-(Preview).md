@@ -89,6 +89,8 @@ curl "https://api.domainr.com/v2/search?client_id={client_id}&query=acecafe"
 
 The `status` command checks the availabilty status of one or more domain names. It accepts a single argument `domain` as a comma-delimited list of domain names.
 
+The response will contain a JSON array of `status` objects with three keys: `domain`, `status`, and `summary`. The `status` key is a space-delimited list of status types for the given domain, in increasing order of precedence. The `summary` key will always contain the last value in the `status` key.
+
 #### Example
 
 ##### Request
