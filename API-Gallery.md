@@ -49,7 +49,7 @@
 - [DomainFindr for Windows](http://domainfindr.joe.gl/) by [Joe Glombek](http://joe.gl/)
 - [WhoSMS](http://whosms-nealrs.rhcloud.com/) by [Neal Shyam](http://nealshyam.com/)
 
-## Client Libraries
+## CLI & Client libraries
 
 ### `C#`
 
@@ -62,6 +62,7 @@
 ### Go
 
 - [Wrapper](https://github.com/mvader/domainr-go) by [Miguel Molina](http://mvader.me/)
+- [CLI](https://github.com/daryl/gomain/) by [Daryl](https://github.com/daryl)
 
 ### JavaScript / Node.js
 
