@@ -132,3 +132,31 @@ curl "https://api.domainr.com/v2/status?client_id={client_id}&domain=ace.coffee,
   ]
 }
 ```
+
+##### Domain Status
+
+Domainr returns status as a space-separated list of status flags, in increasing order of priority.
+The last (right-most) status can be considered the overall or summary status.
+
+| Status            | Example | Description |
+| ----------------- | ------- | ----------- |
+| `unknown`         |                             | unknown status, usually resulting from an error or misconfiguration |
+| `undelegated`     | hello.edu                   | the domain is not present in [DNS](http://en.wikipedia.org/wiki/Domain_Name_System) |
+| `inactive`        | nonexistent.xyz             | inactive (available for new registration) |
+| `pending`         | morning.cafe                | TLD not yet in the root zone file |
+| `unregisterable`  | hello.google                | no registrars offer this domain for sale |
+| `disallowed`      | re.coffee                   | disallowed by the registry, ICANN, or other (wrong script, etc.) |
+| `claimed`         | brand.co                    | claimed or reserved by some party (not available for new registration) |
+| `reserved`        | google.bargains             | explicitly reserved by ICANN, the registry, or another party |
+| `dpml`            | google.bargains             | [Domains Protected Marks List](http://www.donuts.co/dpml/), reserved for trademark holders |
+| `invalid`         | (a domain with > 64 chars)  | technically invalid, e.g. too long or too short |
+| `active`          | ace.coffee                  | active (registered) |
+| `parked`          | 01.net                      | active and parked |
+| `marketed`        | la.co                       | explicitly marketed as for sale |
+| `premium`         | ace.pizza                   | premium domain name for sale by the registry |
+| `suffix`          | blogspot.com                | a public suffix according to [publicsuffix.org](http://publicsuffix.org) |
+| `registrar`       | dnsimple.com                | a domain controlled by a registrar |
+| `zone`            | co.uk                       | a zone (domain extension) in the Domainr database |
+| `tld`             | com                         | top-level domain |
+
+The status for **.com** is `claimed active suffix zone tld`, meaning it is claimed, in active use (registered), a known public suffix, a zone in Domainr’s database, and a TLD. Its status can be summarized as `tld`.
