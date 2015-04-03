@@ -33,7 +33,7 @@ The version 2 API fully supports the [CORS](http://enable-cors.org) (Cross-Origi
 
 #### JSONP
 
-To query the Domainr API from a browser that does not support CORS, you can request a [JSOP](http://json-p.org) response by including the `callback` parameter with the name of a JavaScript function to call in any API URL. Note: all JSON requests will respond with a `200 OK` status to ensure the browser evaluates the response.
+To query the Domainr API from a browser that does not support CORS, you can request a [JSONP](http://json-p.org) response by including the `callback` parameter with the name of a JavaScript function to call in any API URL. Note: all JSON requests will respond with a `200 OK` status to ensure the browser evaluates the response.
 
 ## API Commands
 
