@@ -1,4 +1,4 @@
-# Domainr API (version 1)
+# Domainr API (v1)
 
 ## Notice
 
