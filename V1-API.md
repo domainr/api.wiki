@@ -1,12 +1,10 @@
-## JSON API
-
 > **Notice:** Usage of this API subject to the Domainr API [Terms of Use](https://github.com/domainr/api/wiki/Terms).
 
-### Introduction
+## Introduction
 
-The JSON API has two methods: `Search` and `Info`.
+The base URL for all V1 requests: **[https://api.domainr.com/v1](https://api.domainr.com/v1)**
 
-Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
+The Domainr V1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
 [https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr)
 
