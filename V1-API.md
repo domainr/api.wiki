@@ -16,6 +16,10 @@ The Domainr V1 API has two methods: `Search` and `Info`. Each responds to a `GET
 foobar({"query":"domainr", "results":[]})
 ```
 
+### Cross-Domain and JSONP
+
+The version 2 API fully supports the [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) standard for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
+
 ## Methods
 
 ### Search
