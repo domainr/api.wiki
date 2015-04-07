@@ -12,7 +12,7 @@
 - Eric Case ([@case](https://twitter.com/case))
 - Randy Reddig ([@rr](https://twitter.com/rr))
 
-## Web site
+## Website
 
 - [https://domainr.com](https://domainr.com/)
 - Logo — [on dropbox](https://www.dropbox.com/s/5m4vhhrgrjnb2ia/icon-1024x1024-alpha.png?dl=0)
