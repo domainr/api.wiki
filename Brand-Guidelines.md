@@ -1,4 +1,4 @@
-# Domainr Marketing Reference Guide
+# Domainr Brand Guidelines
 
 ## Naming
 
