@@ -1,8 +1,12 @@
-> **Notice:** Usage of this API subject to the Domainr API [Terms of Use](https://github.com/domainr/api/wiki/Terms).
+## Notice
+
+As of April 2015, **the base URL for JSON API requests has changed**. The base URL for JSON API requests is now:
+
+> #### **https://api.domainr.com/v1**
+
+We will redirect API requests sent to the old base URL until **July 1, 2015**. Please update your clients accordingly.
 
 ## Introduction
-
-The base URL for all V1 requests: **[https://api.domainr.com/v1](https://api.domainr.com/v1)**
 
 The Domainr V1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
