@@ -10,7 +10,7 @@
 
 The Domainr API lets you programmatically interact with [Domainr](https://domainr.com/).
 
-There are two APIs: an HTML forms API for simple integrations, and a JSON-based API for web services and client-side implementations written in JavaScript.
+There are two APIs: an [HTML forms API](https://github.com/domainr/api/wiki/Forms-API) for simple integrations, and a [JSON-based API](https://github.com/domainr/api/wiki/V1-API for web services and client-side implementations written in JavaScript.
 
 ## News and Updates
 
