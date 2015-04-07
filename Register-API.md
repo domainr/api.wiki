@@ -1,4 +1,4 @@
-## Register API
+# Register API
 
 > **Notice:** Usage of this API subject to the Domainr API [Terms of Use](https://github.com/domainr/api/wiki/Terms).
 
