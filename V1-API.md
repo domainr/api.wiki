@@ -12,7 +12,7 @@ We will redirect API requests sent to the old base URL until **July 1, 2015**. P
 
 The Domainr version 1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
-[https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr)
+[https://api.domainr.com/v1/info?callback=foobar&client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=CLIENT_ID&q=domai.nr)
 
 ```json
 foobar({"query":"domainr", "results":[]})
@@ -28,7 +28,7 @@ The Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource S
 
 Responds to a `GET` request with the arguments specified in the query string:
 
-> [https://api.domainr.com/v1/search?client_id=example&q=domai.nr](https://api.domainr.com/v1/search?client_id=example&q=domai.nr)
+> [https://api.domainr.com/v1/search?client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/search?client_id=CLIENT_ID&q=domai.nr)
 
 The server will respond with a JSON object:
 
@@ -113,7 +113,7 @@ The server will return errors, if any, in a top level key in the response object
 
 Responds to a `GET` request with the arguments specified in the query string:
 
-> [https://api.domainr.com/v1/info?client_id=example&q=domai.nr](https://api.domainr.com/v1/info?client_id=example&q=domai.nr)
+> [https://api.domainr.com/v1/info?client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/info?client_id=example&q=domai.nr)
 
 The response will be a JSON object:
 
