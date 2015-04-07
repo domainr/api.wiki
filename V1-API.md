@@ -8,7 +8,7 @@ We will redirect API requests sent to the old base URL until **July 1, 2015**. P
 
 ## Introduction
 
-The Domainr V1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
+The Domainr version 1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
 [https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr)
 
@@ -18,7 +18,7 @@ foobar({"query":"domainr", "results":[]})
 
 ### Cross-Domain and JSONP
 
-The version 2 API fully supports the [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) standard for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
+The Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
 
 ## Methods
 
