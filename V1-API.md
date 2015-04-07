@@ -12,9 +12,9 @@ The Domainr V1 API has two methods: `Search` and `Info`. Each responds to a `GET
 foobar({"query":"domainr", "results":[]})
 ```
 
-### Methods
+## Methods
 
-#### Search
+### Search
 
 Responds to a `GET` request with the arguments specified in the query string:
 
@@ -99,7 +99,7 @@ The server will return errors, if any, in a top level key in the response object
 }
 ```
 
-#### Info
+### Info
 
 Responds to a `GET` request with the arguments specified in the query string:
 
