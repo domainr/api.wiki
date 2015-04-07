@@ -8,7 +8,7 @@ The JSON API has two methods: `Search` and `Info`.
 
 Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
-[https://domainr.com/api/json/info?callback=foobar&client_id=example&q=domai.nr](https://domainr.com/api/json/info?callback=foobar&client_id=example&q=domai.nr)
+[https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=example&q=domai.nr)
 
 ```json
 foobar({"query":"domainr", "results":[]})
@@ -20,7 +20,7 @@ foobar({"query":"domainr", "results":[]})
 
 Responds to a `GET` request with the arguments specified in the query string:
 
-> [https://domainr.com/api/json/search?client_id=example&q=domai.nr](https://domainr.com/api/json/search?client_id=example&q=domai.nr)
+> [https://api.domainr.com/v1/search?client_id=example&q=domai.nr](https://api.domainr.com/v1/search?client_id=example&q=domai.nr)
 
 The server will respond with a JSON object:
 
@@ -105,7 +105,7 @@ The server will return errors, if any, in a top level key in the response object
 
 Responds to a `GET` request with the arguments specified in the query string:
 
-> [https://domainr.com/api/json/info?client_id=example&q=domai.nr](https://domainr.com/api/json/info?client_id=example&q=domai.nr)
+> [https://api.domainr.com/v1/info?client_id=example&q=domai.nr](https://api.domainr.com/v1/info?client_id=example&q=domai.nr)
 
 The response will be a JSON object:
 
