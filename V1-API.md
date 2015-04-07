@@ -1,6 +1,6 @@
 ## Notice
 
-As of April 2015, **the base URL for JSON API requests has changed**. The base URL for JSON API requests is now:
+As of April 2015, **the base URL has changed**. The base URL for Domainr JSON API requests is now:
 
 > #### **https://api.domainr.com/v1**
 
