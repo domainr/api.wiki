@@ -144,7 +144,7 @@ The last (right-most) status can be considered the overall or summary status.
 | `undelegated`     | hello.edu                   | the domain is not present in [DNS](http://en.wikipedia.org/wiki/Domain_Name_System) |
 | `inactive`        | nonexistent.xyz             | inactive (available for new registration) |
 | `pending`         | morning.cafe                | TLD not yet in the root zone file |
-| `unregisterable`  | hello.google                | no registrars offer this domain for sale |
+| `unregistrable`  | hello.google                | no registrars offer this domain for sale |
 | `disallowed`      | re.coffee                   | disallowed by the registry, ICANN, or other (wrong script, etc.) |
 | `claimed`         | brand.co                    | claimed or reserved by some party (not available for new registration) |
 | `reserved`        | google.bargains             | explicitly reserved by ICANN, the registry, or another party |
