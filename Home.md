@@ -1,17 +1,13 @@
 # Domainr API
 
-> #### Notice
-
-> Effective **December 1, 2014**, the Domainr API requires authentication for for all requests. If you have, or are building a product or service that uses the Domainr API, fill out the form below. We’ll provide you with an API client ID to ensure access after December 1.
-
-> [**Register a Domainr API client or get a new client ID**](https://docs.google.com/forms/d/191jRookiODgYynxmX8rXuWTb4yE2gkw3N06wHF44tYs/viewform)
-
-## Overview
-
-The Domainr API lets you programmatically interact with [Domainr](https://domainr.com/).
+The Domainr API lets you programmatically interact with [Domainr](https://domainr.com/), the instant domain search engine.
 
 There are two APIs: an [HTML forms API](https://github.com/domainr/api/wiki/Forms-API) for simple integrations, and a [JSON API](https://github.com/domainr/api/wiki/V1-API) for web services and client-side implementations written in JavaScript.
 
-## News and Updates
+## Try it for free
+
+Test the Domainr API [for free at Mashape](https://www.mashape.com/nbio/domainr).
+
+## Updates
 
 Join the [domainr-api announcement list](https://groups.io/org/groupsio/domainr-api) for infrequent updates. Subscribe by email: [domainr-api+subscribe@groups.io](mailto:domainr-api+subscribe@groups.io)
