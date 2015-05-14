@@ -1,34 +1,43 @@
 # Domainr API (v1)
 
-## Notice
+## Authentication
 
-As of April 2015, **the base URL has changed**. The base URL for Domainr JSON API requests is now:
+Try the Domainr API [for free at Mashape](https://www.mashape.com/nbio/domainr), and use [your Mashape API key to authenticate](http://docs.mashape.com/api-keys). For high-volume commercial usage, [contact us](mailto:ping@domainr.com).
 
-> #### **https://api.domainr.com/v1**
+### Endpoints
 
-We will redirect API requests sent to the old base URL until **July 1, 2015**. Please update your clients accordingly.
+- `https://domainr.p.mashape.com/` — Mashape developers
+- `https://api.domainr.com/` — Commercial developers
 
-## Introduction
+## Methods
 
 The Domainr version 1 API has two methods: `Search` and `Info`. Each responds to a `GET` request. When called with the optional `callback` parameter, the return value will be wrapped with your callback function:
 
-[https://api.domainr.com/v1/info?callback=foobar&client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/info?callback=foobar&client_id=CLIENT_ID&q=domai.nr)
+Request:
 
-```json
-foobar({"query":"domainr", "results":[]})
-```
+> ```
+> /v1/info?q=example.com&callback=foobar
+> ```
+
+Response:
+
+> ```json
+> foobar({"query":"example", "results":[]})
+> ```
 
 ### Cross-Domain and JSONP
 
-The Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
+Mashape developers: see [Mashape's JavaScript documentation](http://docs.mashape.com/javascript) for details.
+
+Commercial developers: the Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
 
 ## Methods
 
 ### Search
 
-Responds to a `GET` request with the arguments specified in the query string:
+Responds to a `GET` request with arguments specified in the query string:
 
-> [https://api.domainr.com/v1/search?client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/search?client_id=CLIENT_ID&q=domai.nr)
+> `/v1/search?q=domai.nr`
 
 The server will respond with a JSON object:
 
@@ -37,7 +46,7 @@ The server will respond with a JSON object:
   "query": "domai.nr",
   "results": [{
     "domain": "domai.nr",
-    "register_url": "http://domai.nr/domai.nr/register",
+    "register_url": "http://domai.com/domai.nr/register",
     "host": "",
     "path": "",
     "subdomain": "domai.nr",
@@ -113,7 +122,7 @@ The server will return errors, if any, in a top level key in the response object
 
 Responds to a `GET` request with the arguments specified in the query string:
 
-> [https://api.domainr.com/v1/info?client_id=CLIENT_ID&q=domai.nr](https://api.domainr.com/v1/info?client_id=example&q=domai.nr)
+> `/v1/info?q=domai.nr`
 
 The response will be a JSON object:
 
