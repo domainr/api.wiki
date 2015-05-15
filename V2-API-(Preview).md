@@ -3,13 +3,13 @@
 ## Notes
 
 - The version 2 API is currently under development, and may change at any time.
-- All request must include a valid `client_id` parameter (your API key).
+- All requests from commercial developers must include a valid `client_id` parameter (your API key).
 - Requests must come from a whitelisted [CORS](http://enable-cors.org) origin. Please let us know which hostnames you’d like supported. Note: `www.domain.com` and `domain.com` are considered separate origins. You do not need to specify `localhost` or `127.0.0.1`. For mobile apps, we will whitelist your API key with `*`.
 - Please get in touch with any questions or comments: <partners@domainr.com>
 
 ## General
 
-- The base URL for all API commands is: `https://api.domainr.com/v2`
+- the base URL for requests is: `https://api.domainr.com/v2`
 - The API server will respond identically on port 80 (http) and port 443 (https).
 - All API commands require a `client_id` parameter (your API key).
 
@@ -42,8 +42,9 @@ To query the Domainr API from a browser that does not support CORS, you can requ
 The `search` command performs a real-time query of the search term(s) against the known zone database, making recommendations, stemming, Unicode folding, IDN normalization, and other refinements. It accepts the following arguments:
 
 - `query` (required) — term(s) to search against.
-- `country` — optionally override the IP location detection for country-code TLDs.
+- `location` — optionally override the IP location detection for country-code TLDs.
 - `registrar` — the *domain name* of a specific registrar to filter results by that registrar’s supported list of extensions.
+- `defaults` — optionally include a list of comma-separated domain extensions, to include by default.
 
 #### Example
 
