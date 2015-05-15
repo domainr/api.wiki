@@ -7,7 +7,7 @@ Try the Domainr API [for free at Mashape](https://www.mashape.com/nbio/domainr),
 ### Endpoints
 
 - `https://domainr.p.mashape.com/` — Mashape developers
-- `https://api.domainr.com/` — Commercial developers
+- `https://api.domainr.com/` — High-volume commercial developers
 
 ## Methods
 
@@ -29,7 +29,7 @@ Response:
 
 Mashape developers: see [Mashape's JavaScript documentation](http://docs.mashape.com/javascript) for details.
 
-Commercial developers: the Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
+High-volume commercial developers: the Domainr API supports [CORS](http://enable-cors.org) (Cross-Origin Resource Sharing) for cross-domain API access from the browser. API clients must whitelist their origin hosts (`example.com www.example.com staging.example.com`) prior to accessing the API. Note: `localhost` (and equivalent IP addresses) are automatically whitelisted.
 
 ## Methods
 
