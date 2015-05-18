@@ -2,7 +2,7 @@
 
 ## Notes
 
-- The version 2 API is currently under development, and may change at any time.
+- The version 2 API is currently under development, and may change at any time; the v1 API is available [for free at Mashape](https://www.mashape.com/nbio/domainr).
 - All requests from commercial developers must include a valid `client_id` parameter (your API key).
 - Requests must come from a whitelisted [CORS](http://enable-cors.org) origin. Please let us know which hostnames you’d like supported. Note: `www.domain.com` and `domain.com` are considered separate origins. You do not need to specify `localhost` or `127.0.0.1`. For mobile apps, we will whitelist your API key with `*`.
 - Please get in touch with any questions or comments: <partners@domainr.com>
