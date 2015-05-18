@@ -2,7 +2,9 @@
 
 ## Authentication
 
-Try the Domainr API [for free at Mashape](https://www.mashape.com/nbio/domainr), and use [your Mashape API key to authenticate](http://docs.mashape.com/api-keys). For high-volume commercial usage, [contact us](mailto:ping@domainr.com).
+Try the Domainr API [for free at Mashape](https://www.mashape.com/nbio/domainr), and use [your Mashape API key to authenticate](http://docs.mashape.com/api-keys).
+
+For high-volume commercial usage, [contact us](mailto:ping@domainr.com).
 
 ### Endpoints
 
