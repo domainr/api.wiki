@@ -9,6 +9,7 @@ For high-volume commercial usage, [contact us](mailto:ping@domainr.com).
 ### Endpoints
 
 - `https://domainr.p.mashape.com/` — Mashape developers
+  - example query: `https://domainr.p.mashape.com/v1/search?mashape-key={your-Mashape-API-key}&q=acme%20cafe`
 - `https://api.domainr.com/` — High-volume commercial developers
 
 ## Methods
