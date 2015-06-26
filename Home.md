@@ -1,8 +1,6 @@
 # Domainr API
 
-The Domainr API lets you programmatically interact with [Domainr](https://domainr.com/), the instant domain search engine.
-
-There are two APIs: an [HTML forms API](https://github.com/domainr/api/wiki/Forms-API) for simple integrations, and a [JSON API](https://github.com/domainr/api/wiki/V1-API) for web services and client-side implementations written in JavaScript.
+See [domainr.build](http://domainr.build) for the documentation.
 
 ## Try it for free
 
