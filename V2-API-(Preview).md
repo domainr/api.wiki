@@ -1,3 +1,3 @@
 # Domainr API (v2)
 
-See [domainr.build](http://domainr.readme.io/v2.0/) for v2 documentation.
+See [domainr.com/docs/api](https://domainr.com/docs/api) for v2 documentation.
